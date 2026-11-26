@@ -1,66 +1,47 @@
-# Resume template
+# Alexander Glantz | Resume
 
-*A simple Jekyll + GitHub Pages powered resume template.*
+Online resume of Alexander Glantz, Technical Product Owner & AI Engineer for ML platforms, MLOps and computer vision in Berlin.
 
-![img](images/screenshot.png)
+Live at [alexglantz.github.io/resume](https://alexglantz.github.io/resume/).
 
-## Docs
+Built with Jekyll and hosted on GitHub Pages, based on [jglovier/resume-template](https://github.com/jglovier/resume-template).
 
-### Running locally
+## Content
 
-To test locally, run the following in your terminal:
+| What | Where |
+| --- | --- |
+| Name, title, intro, contact, social links, visible sections | `_config.yml` |
+| Experience | `_data/experience.yml` |
+| Education | `_data/education.yml` |
+| Skills | `_data/skills.yml` |
+| Certifications | `_data/certifications.yml` |
+| Languages | `_data/languages.yml` |
+| Projects (currently hidden) | `_data/projects.yml` |
+| Page layout and section order | `_layouts/resume.html` |
+| Avatar | `images/avatar.jpg` |
 
-1. Clone repo locally
-1. `bundle install`
-2. `bundle exec jekyll serve`
-3. Open your browser to `localhost:4000`
+Sections are toggled via the `resume_section_*` options in `_config.yml`. Changes to `_config.yml` require a restart of the local Jekyll server.
 
-### Running locally with Docker
+## Running locally
 
-To test locally with docker, run the following in your terminal after installing docker into your system:
+```sh
+bundle install
+bundle exec jekyll serve
+```
 
-1. `docker image build -t resume-template .`
-2. `docker run --rm --name resume-template -v "$PWD":/home/app --network host resume-template`
+Then open `http://localhost:4000`.
 
-### Customizing
+### With Docker
 
-First you'll want to fork the repo to your own account. Then clone it locally and customize, or use the GitHub web editor to customize.
+```sh
+docker image build -t resume .
+docker run --rm --name resume -v "$PWD":/home/app --network host resume
+```
 
-#### Options/configuration
+## Publishing
 
-Most of the basic customization will take place in the `/_config.yml` file. Here is a list of customizations available via `/_config.yml`:
-
-[...write these out...]
-
-#### Editing content
-
-Most of the content configuration will take place in the `/_layouts/resume.html` file. Simply edit the markup there accordingly
-
-### Publishing to GitHub Pages for free
-
-[GitHub Pages](https://pages.github.com/) will host this for free with your GitHub account. Just make sure you're using a `gh-pages` branch, and the site will automatically be available at `yourusername.github.io/resume-template` (you can rename the repo to resume for your own use if you want it to be available at `yourusername.github.io/resume`). You can also add a CNAME if you want it to be available at a custom domain...
-
-### Configuring with your own domain name
-
-To setup your GH Pages site with a custom domain, [follow the instructions](https://help.github.com/articles/setting-up-a-custom-domain-with-github-pages/) on the GitHub Help site for that topic.
-
-### Themes
-
-Right now resume-template only has one theme. More are coming :soon: though. :heart:
-
-## Roadmap
-
-A feature roadmap is [available here](https://github.com/jglovier/resume-template/projects/1). If you features suggestions, please [open a new issue](https://github.com/jglovier/resume-template/issues/new).
-
-## Contributing
-
-If you spot a bug, or want to improve the code, or even make the dummy content better, you can do the following:
-
-1. [Open an issue](https://github.com/jglovier/resume-template/issues/new) describing the bug or feature idea
-2. Fork the project, make changes, and submit a pull request
+The site is served by GitHub Pages from the `gh-pages` branch. Pushing to `gh-pages` publishes the changes.
 
 ## License
 
-The code and styles are licensed under the MIT license. [See project license.](LICENSE) Obviously you should not use the content of this demo repo in your own resume. :wink:
-
-Disclaimer: Use of Lisa M. Simpson image and name used under [Fair Use](https://en.wikipedia.org/wiki/Fair_use) for educational purposes. Project license does not apply to use of this material.
+Code and styles are MIT licensed, see [LICENSE](LICENSE). The resume content (text, data files, avatar) is personal and not covered by the license.
