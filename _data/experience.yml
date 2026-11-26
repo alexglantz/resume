@@ -1,19 +1,25 @@
 # Jobs
-# VP of Global Communications
-- company: Springfield International Human Rights Outreach
-  position: VP of Global Communications
-  duration: Oct, 2013 &mdash; Present
-  summary: Write about your core competencies in one or two sentences describing your position. If you held the position for a long time, it could be a longer section, including a couple bullet points	<ul class="resume-item-list"><li>A project you are proud of</li><li>Another awesome project</li><li>or a team or department you worked with</li></ul>
+- company: CARIAD
+  position: Senior Product Owner, Machine Learning Platform & Frameworks
+  duration: Oct 2025 &ndash; Present
+  summary: <ul class="resume-item-list"><li>Owned the end-to-end product strategy, roadmap, and backlog for an enterprise-wide ML framework and cloud platform for training, evaluation, optimization, and deployment of AI models on exterior and interior sensor data (camera, radar, LiDAR).</li><li>Drove the cloud and MLOps architecture (Azure Machine Learning, Kubernetes, Docker, Infrastructure as Code, CI/CD) and led the technical consolidation of acquired perception stacks to eliminate code and infrastructure redundancies.</li><li>Scaled platform adoption from 1 to 12+ internal engineering teams (including In-Cabin Sensing, Perception, and Auto-Labeling) through requirements engineering, stakeholder alignment, and self-service onboarding.</li><li>Scaled and functionally led an international, cross-functional engineering team of up to 17 members across Germany and India, while steering external development partners.</li><li>Established enterprise governance, cloud security, and data privacy standards (least-privilege access models, Transfer Impact Assessments) alongside safety-critical software quality gates.</li></ul>
 
-# Director of Digital Stratgy
-- company: United Nations Human Rights Council
-  position: Director of Digital Strategy
-  duration:  Jun, 2010 &mdash; Sept, 2013
-  summary: If your stint was shorter, feel free to be brief and just call out the most meaningful points of your role. Be concise, and be meaninful. The person reading just needs enough to want to talk to you more about your experience.
+- company: CARIAD
+  position: Senior Product Owner, Dynamic Object Detection
+  duration: Feb 2021 &ndash; Sep 2025
+  summary: <ul class="resume-item-list"><li>Held strategic and operational product ownership (vision, roadmap, backlog) for Dynamic Object Detection within the Automated Driving and Parking perception stack.</li><li>Led the architectural migration from single-sensor approaches to an end-to-end transformer-based, multimodal 360° sensor fusion (multi-camera and radar) across multiple interconnected engineering teams.</li><li>Aligned customer and stakeholder requirements with the technical roadmap across the Automated Driving Alliance, ensuring compliance with automotive software and safety standards.</li></ul>
 
+- company: HELLA Aglaia Mobile Vision GmbH
+  position: Product Owner, Object Detection (Automotive Vision Solutions)
+  duration: Jun 2018 &ndash; Feb 2021
+  summary: <ul class="resume-item-list"><li>Led the transition of dynamic object detection from classical machine learning to deep learning (CNN-based architectures).</li><li>Integrated AI workflows and data-driven development processes into existing automotive engineering lifecycles.</li><li>Delivered object detection and tracking software for global multipurpose camera series projects with international OEMs and tier-1 partners.</li></ul>
 
-# Communications Coordinator
-- company: Springfield Women & Children's Center
-  position: Communications Coordinator
-  duration:   Jun, 2008  &mdash; May, 2010
-  summary: Led communication efforts across digital and traditional media channels for marketing and public relations, internal communication strategies, and coordinated support programs for the recipients of the center's services.
+- company: HELLA Aglaia Mobile Vision GmbH
+  position: Software Engineer, Computer Vision & Machine Learning
+  duration: Jan 2013 &ndash; May 2018
+  summary: <ul class="resume-item-list"><li>Developed classical machine learning and computer vision algorithms for dynamic object detection and lane perception (including Botts' Dots detection).</li><li>Contributed to the architectural design, algorithmic optimization, and series deployment of lane and object tracking software for multipurpose camera systems.</li></ul>
+
+- company: Technische Universität Berlin
+  position: Research Associate, Video Processing & Computer Vision
+  duration: May 2008 &ndash; Dec 2012
+  summary: <ul class="resume-item-list"><li>Conducted research at the Communication Systems Group within the European Networks of Excellence VISNET II, PetaMedia, and 3DTV.</li><li>Developed algorithms for video quality enhancement and bit rate reduction using temporal filtering and higher-order motion estimation.</li><li>Designed computer vision methods for sprite-based and multi-view video coding based on camera motion characterization.</li><li>Published five peer-reviewed papers in IEEE and Springer journals (including IEEE Transactions on Circuits and Systems for Video Technology).</li></ul>

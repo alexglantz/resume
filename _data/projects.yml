@@ -1,16 +1,35 @@
 # Projects
-# uncomment the urls if you wish to display them, and add your own URL
+- project: Backlog Steward (PO Copilot)
+  role: Author
+  duration: 2026
+  description: Autonomous LLM-powered agent system that analyzes product backlogs, enforces quality rules, and proposes changes via dry-runs. Built with LangChain, FastAPI, and the OpenAI API.
 
-# jazznotes.io
-- project: jazznotes.io
-  role: Founder & Primary Developer
-  duration: 2012 &mdash; Present
-  # url: "#"
-  description: Jazz Notes is an open source node/ember app that helps you keep track of your music compositions and new ideas.
+- project: ai-context
+  role: Author
+  duration: 2026
+  url: "https://github.com/alexglantz/ai-context"
+  description: Centralized, model-agnostic rules, workflows, skills, templates, and prompts for AI coding agents, with versioned per-project plans and handoffs.
 
-# Springfield Community Outreach Group
-- project: Springfield Community Outreach Group
-  role: Co-Founder & Organizer
-  duration: 2007 &mdash; Present
-  # url: "#"
-  description: SCOG is a local monthly meetup in Springfield where we share opportunities to volunteer in the community and organize support for families and neighborhoods in need of assistance that the community can provide.
+- project: book-dice
+  role: Author
+  duration: 2026
+  url: "https://github.com/alexglantz/book-dice"
+  description: Swift CLI and local web UI that uses weighted dice rolls to pick a bookshelf section and then the next book to read.
+
+- project: Embedded hardware projects
+  role: Author
+  duration: 2025 &ndash; 2026
+  url: "https://github.com/alexglantz/split-flap"
+  description: Microcontroller tinkering in C/C++, including a split-flap display, a desk companion device, and an LCD1602 driver.
+
+- project: Reinforcement Learning Tic Tac Toe
+  role: Author
+  duration: 2023
+  url: "https://github.com/alexglantz/rl-ttt"
+  description: Tic Tac Toe agent trained with reinforcement learning in Python.
+
+- project: Distracted Driver Detection
+  role: Author
+  duration: 2018
+  url: "https://github.com/alexglantz/capstone"
+  description: Capstone project of the Udacity Machine Learning Engineer Nanodegree, classifying driver distraction from in-cabin camera images (Kaggle State Farm dataset).

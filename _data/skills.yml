@@ -1,12 +1,12 @@
 # Skills
-# Organizational leadership
-- skill: Organizational leadership
-  description: I have several years of experience leading organziations from community groups to business departments. From public speaking, to mentoring, to coordination of people and events, I can lead in any context.
+- skill: Product & Leadership
+  description: Product strategy and roadmaps, backlog ownership, Scaled Agile Framework (SAFe PO/PM), requirements engineering, stakeholder management, leading distributed cross-functional teams and external partners.
 
-# Communications strategy
-- skill: Communications strategy
-  description: Content and marketing strategy,
+- skill: Machine Learning & Computer Vision
+  description: Deep learning (CNNs, transformers), multimodal sensor fusion (camera, radar, LiDAR), object detection and tracking, lane perception, video processing, PyTorch.
 
-# Digital content development and creation
-- skill: Digital content development and creation
-  description: Copy writing, graphic design, web design, front-end web development, print design
+- skill: MLOps & Cloud
+  description: Azure Machine Learning, Kubernetes, Docker, Infrastructure as Code (Terraform), CI/CD (GitHub Actions), cloud security, governance, and data privacy.
+
+- skill: AI Engineering
+  description: Python, LangChain and LLM agent systems, FastAPI, pydantic, pytest, agentic coding workflows with Claude Code.
